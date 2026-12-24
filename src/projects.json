@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "optimized-moirai",
+    "title": "OPTIMIZED MOIRAI",
+    "summary": "Forecasting the direction of intraday price moves one hour ahead using five-minute market bars.",
+    "role": "Model development and evaluation",
+    "tools": "Time series, walk-forward validation, forecasting",
+    "idea": "The pipeline compares classical baselines, recurrent networks, transformers and Moirai with chronological splits.",
+    "source": "https://github.com/Prishu-04/Computational-Finance-research-paper",
+    "outcome": "An interactive prediction simulator and model-comparison dashboard accompany the research.",
+    "art": "finance",
+    "category": "Machine Learning"
+  },
+  {
+    "slug": "wireless-sensor-networks",
+    "title": "WIRELESS SENSOR NETWORKS",
+    "summary": "Energy-efficient clustering with TDMA scheduling and a grey wolf optimizer.",
+    "role": "Co-author with Avipsha Banerjee and Dr. Hitesh Mohapatra",
+    "tools": "Network simulation, clustering, energy modeling",
+    "idea": "We compared scheduling and clustering methods on a 100-node network, allowing inactive cluster members to sleep.",
+    "source": "/documents/wireless-sensor-networks.pdf",
+    "outcome": "Across twenty simulated deployments the proposed method reached first node death at round 992 on average under TDMA with sleep.",
+    "art": "networks",
+    "category": "Networks"
+  },
+  {
+    "slug": "defect-quality-predictor",
+    "title": "DEFECT QUALITY PREDICTOR",
+    "summary": "A machine-learning project for predicting defect and scrap outcomes from inspection and process records.",
+    "role": "Machine learning and data engineering",
+    "tools": "Python, scikit-learn, MLflow, PostgreSQL",
+    "idea": "The project connects inspection, batch and defect records through a relational schema.",
+    "source": "https://github.com/Prishu-04/Defect-Process-Quality-Predictor",
+    "outcome": "Its evaluation design compares three classical models using cross-validation and cost-weighted thresholds.",
+    "art": "quality",
+    "category": "Predictive Modeling"
+  },
+  {
+    "slug": "visual-defect-classifier",
+    "title": "VISUAL DEFECT CLASSIFIER",
+    "summary": "A convolutional image classifier for manufacturing inspection images.",
+    "role": "Computer vision",
+    "tools": "PyTorch Lightning, Keras, Albumentations, OpenCV",
+    "idea": "Parallel implementations explore the same image classification task in PyTorch and Keras.",
+    "source": "https://github.com/Prishu-04/Visual_Detect_Classifier",
+    "outcome": "The comparison focuses on training curves, accuracy and inference latency.",
+    "art": "vision",
+    "category": "Computer Vision"
+  },
+  {
+    "slug": "manufacturing-knowledge-agent",
+    "title": "MANUFACTURING KNOWLEDGE AGENT",
+    "summary": "An in-progress retrieval assistant for process documentation and sensor logs.",
+    "role": "AI engineering · In progress",
+    "tools": "Retrieval, vector search, FastAPI",
+    "idea": "The assistant is designed to answer questions about yield and inspection history using cited evidence.",
+    "source": "https://github.com/Prishu-04/Manufacturing-Knowledge-Agent",
+    "outcome": "The design combines document retrieval with relational data and requires human approval before writes.",
+    "art": "agent",
+    "category": "Machine Learning"
+  }
+]
